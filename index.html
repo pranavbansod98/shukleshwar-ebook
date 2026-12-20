@@ -5,632 +5,268 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Shukleshwar Ebook | Discover Knowledge</title>
+<title>Shukleshwar Ebook | Digital Library</title>
 
-<meta name="description" content="Explore Shukleshwar Ebook, your digital library for education, technology, business and knowledge.">
+<meta name="description" content="Discover books, explore knowledge and read online at Shukleshwar Ebook.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 
 <style>
-
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box}
 
 :root{
- --green:#245b43;
- --dark:#142c21;
- --gold:#d7b66d;
- --bg:#faf9f6;
- --white:#ffffff;
- --muted:#777;
+--green:#245b43;
+--dark:#142c21;
+--gold:#d7b66d;
+--bg:#faf9f6;
 }
 
-html{
- scroll-behavior:smooth;
-}
-
-body{
- font-family:'DM Sans',sans-serif;
- background:var(--bg);
- color:#25342b;
-}
-
-a{
- text-decoration:none;
- color:inherit;
-}
-
-button{
- font-family:inherit;
- cursor:pointer;
-}
-
-/* HEADER */
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:#25342b}
+a{text-decoration:none;color:inherit}
 
 header{
- background:white;
- position:sticky;
- top:0;
- z-index:100;
- box-shadow:0 2px 12px #00000010;
+background:white;
+position:sticky;
+top:0;
+z-index:100;
+box-shadow:0 2px 12px #0001;
 }
 
 .navbar{
- max-width:1250px;
- margin:auto;
- padding:13px 25px;
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:15px;
+max-width:1200px;
+margin:auto;
+padding:14px 22px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:15px;
 }
 
-.brand{
- display:flex;
- align-items:center;
- gap:10px;
-}
+.brand{display:flex;align-items:center;gap:10px}
 
-.logo{
- width:48px;
- height:48px;
-}
+.logo{width:48px;height:48px}
 
 .brand-name{
- font-family:'Playfair Display',serif;
- font-size:19px;
- font-weight:800;
- color:var(--green);
+font-family:'Playfair Display',serif;
+font-size:19px;
+font-weight:800;
+color:var(--green);
 }
 
 .brand-name small{
- display:block;
- font-family:'DM Sans',sans-serif;
- font-size:9px;
- letter-spacing:3px;
- color:#a17b36;
+display:block;
+font-family:'DM Sans',sans-serif;
+font-size:9px;
+letter-spacing:3px;
+color:#a17b36;
 }
 
-.navlinks{
- display:flex;
- align-items:center;
- gap:25px;
- font-size:13px;
- font-weight:700;
-}
-
-.navlinks a:hover{
- color:#a17b36;
-}
+.navlinks{display:flex;gap:24px;align-items:center;font-size:13px;font-weight:700}
+.navlinks a:hover{color:#a17b36}
 
 .navbtn{
- background:var(--green);
- color:white!important;
- padding:11px 18px;
- border-radius:7px;
+background:var(--green);
+color:white;
+padding:12px 18px;
+border-radius:6px;
 }
-
-/* HERO IMAGE */
 
 .hero{
- min-height:650px;
- position:relative;
- display:flex;
- align-items:center;
- justify-content:center;
- text-align:center;
- color:white;
-
- background-color:#242424;
-
- background-image:
- linear-gradient(
- rgba(0,0,0,.48),
- rgba(0,0,0,.70)
- ),
- url("./hero-books.jpg");
-
- background-size:cover;
- background-position:center;
- background-repeat:no-repeat;
+min-height:650px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+background:
+linear-gradient(#0008,#000b),
+url("./hero-books.jpg") center/cover no-repeat;
 }
 
-.hero-content{
- width:90%;
- max-width:900px;
- padding:85px 0;
-}
-
-.hero-tag{
- color:var(--gold);
- font-size:12px;
- font-weight:800;
- letter-spacing:5px;
-}
+.hero-content{max-width:900px;width:90%;padding:80px 0}
+.hero-tag{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:5px}
 
 .hero h1{
- font-family:'Playfair Display',serif;
- font-size:60px;
- line-height:1.2;
- margin:23px 0;
- text-shadow:0 3px 15px #000;
+font-family:'Playfair Display',serif;
+font-size:58px;
+line-height:1.2;
+margin:24px 0;
+text-shadow:0 3px 15px #000;
 }
 
-.hero p{
- font-size:16px;
- line-height:1.9;
- color:#eeeeee;
- max-width:680px;
- margin:0 auto 30px;
+.hero p{max-width:680px;margin:0 auto 30px;line-height:1.9;color:#eee}
+
+.primary,.secondary{
+display:inline-block;
+padding:14px 24px;
+border-radius:6px;
+font-weight:800;
+margin:5px;
 }
 
-.hero-buttons{
- display:flex;
- justify-content:center;
- gap:15px;
- flex-wrap:wrap;
+.primary{background:var(--gold);color:#172b20}
+.secondary{border:1px solid white;color:white}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:60px;
+margin-top:55px;
+flex-wrap:wrap;
 }
 
-.primary-btn{
- display:inline-block;
- background:var(--gold);
- color:#192b20;
- padding:15px 26px;
- border-radius:6px;
- font-weight:800;
- border:0;
-}
+.stats strong{display:block;color:var(--gold);font-size:23px}
+.stats span{font-size:11px}
 
-.secondary-btn{
- display:inline-block;
- border:1px solid white;
- color:white;
- padding:14px 26px;
- border-radius:6px;
- font-weight:700;
-}
-
-.primary-btn:hover{
- background:#f0d89e;
-}
-
-.secondary-btn:hover{
- background:white;
- color:#222;
-}
-
-.hero-stats{
- display:flex;
- justify-content:center;
- gap:60px;
- margin-top:55px;
- flex-wrap:wrap;
-}
-
-.hero-stats strong{
- display:block;
- color:var(--gold);
- font-size:23px;
-}
-
-.hero-stats span{
- font-size:11px;
- color:#ddd;
-}
-
-/* COMMON SECTIONS */
-
-.container{
- max-width:1200px;
- margin:55px auto;
- padding:0 25px;
-}
-
-.heading{
- margin-bottom:25px;
-}
-
-.heading h2{
- font-family:'Playfair Display',serif;
- font-size:29px;
- color:var(--dark);
-}
-
-.heading p{
- color:var(--muted);
- font-size:13px;
- margin-top:7px;
-}
-
-/* SEARCH */
+.container{max-width:1200px;margin:55px auto;padding:0 24px}
+.heading{margin-bottom:25px}
+.heading h2{font-family:'Playfair Display',serif;font-size:30px;color:var(--dark)}
+.heading p{color:#777;font-size:13px;margin-top:7px}
 
 .searchbox{
- display:flex;
- background:white;
- border:1px solid #e5e3dc;
- border-radius:8px;
- max-width:650px;
- margin:0 auto 40px;
- padding:7px;
+display:flex;
+max-width:650px;
+margin:0 auto 40px;
+padding:7px;
+background:white;
+border:1px solid #e5e3dc;
+border-radius:8px;
 }
 
-.searchbox input{
- flex:1;
- min-width:0;
- border:0;
- outline:none;
- padding:13px;
- font-size:14px;
+.searchbox input{flex:1;min-width:0;border:0;outline:none;padding:13px;font-size:14px}
+.searchbox button,.buy{
+background:var(--green);
+color:white;
+border:0;
+padding:12px 22px;
+border-radius:6px;
+font-weight:700;
+cursor:pointer;
 }
 
-.searchbox button{
- background:var(--green);
- color:white;
- border:0;
- padding:0 23px;
- border-radius:6px;
- font-weight:700;
-}
-
-/* CATEGORIES */
-
-.categories{
- display:flex;
- gap:11px;
- flex-wrap:wrap;
- margin-bottom:25px;
-}
-
+.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
 .category{
- padding:12px 18px;
- border:1px solid #e6e2d9;
- background:white;
- border-radius:30px;
- font-size:13px;
+border:1px solid #e6e2d9;
+background:white;
+padding:11px 17px;
+border-radius:25px;
+cursor:pointer;
 }
 
-.category.active,
-.category:hover{
- background:var(--green);
- color:white;
- border-color:var(--green);
-}
+.category.active,.category:hover{background:var(--green);color:white}
 
-/* BOOK GRID */
-
-.book-grid{
- display:grid;
- grid-template-columns:repeat(5,minmax(0,1fr));
- gap:20px;
-}
+.shelf{background:white;border:1px solid #e8e5dd;border-radius:12px;padding:22px}
+.book-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 
 .book{
- background:white;
- border:1px solid #e9e6de;
- padding:12px;
- border-radius:10px;
- transition:.25s;
- cursor:pointer;
+border:1px solid #e9e6de;
+border-radius:10px;
+padding:12px;
+transition:.2s;
 }
 
-.book:hover{
- transform:translateY(-5px);
- box-shadow:0 10px 25px #00000012;
-}
+.book:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0001}
 
 .cover{
- height:205px;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:center;
- text-align:center;
- color:white;
- border-radius:5px;
- padding:14px;
- border-left:5px solid #0003;
+height:220px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:15px;
+color:white;
+border-radius:5px;
 }
 
-.cover span{
- font-size:35px;
- margin-bottom:12px;
-}
+.cover span{font-size:40px;margin-bottom:15px}
+.cover strong{font-family:'Playfair Display',serif;font-size:19px}
+.cover small{font-size:9px;letter-spacing:2px;margin-top:12px}
 
-.cover strong{
- font-family:'Playfair Display',serif;
- font-size:17px;
- line-height:1.3;
-}
+.book h3{font-size:14px;margin-top:12px}
+.author{font-size:11px;color:#888;margin-top:5px}
 
-.cover small{
- margin-top:12px;
- font-size:9px;
- letter-spacing:1px;
-}
-
-.book h3{
- font-size:14px;
- margin-top:12px;
-}
-
-.author{
- color:#888;
- font-size:11px;
- margin-top:5px;
-}
+.price{font-size:15px;color:var(--green);font-weight:800}
 
 .book-bottom{
- display:flex;
- justify-content:space-between;
- align-items:center;
- margin-top:13px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-top:15px;
 }
 
-.price{
- color:var(--green);
- font-size:16px;
- font-weight:800;
+.pdf-label{font-size:10px;background:#eaf2e9;color:var(--green);padding:5px 8px;border-radius:4px}
+
+.book-actions{display:flex;gap:7px;margin-top:13px}
+.book-actions a{
+flex:1;
+text-align:center;
+padding:10px 5px;
+border-radius:5px;
+font-size:11px;
+font-weight:800;
 }
 
-.pdf-label{
- background:#eaf2e9;
- color:var(--green);
- padding:5px 8px;
- border-radius:4px;
- font-size:10px;
-}
+.view{border:1px solid var(--green);color:var(--green)}
+.download{background:var(--green);color:white}
 
-.shelf{
- background:white;
- padding:22px;
- border:1px solid #e8e5dd;
- border-radius:12px;
-}
-
-.empty{
- grid-column:1/-1;
- text-align:center;
- padding:40px;
- color:#777;
-}
-
-/* ABOUT */
+.empty{grid-column:1/-1;text-align:center;padding:30px;color:#777}
 
 .about{
- background:#e9eee5;
- border-radius:12px;
- padding:45px;
- text-align:center;
+background:#e9eee5;
+border-radius:12px;
+padding:45px;
+text-align:center;
 }
 
-.about h2{
- font-family:'Playfair Display',serif;
- font-size:30px;
- color:var(--green);
- margin-bottom:12px;
+.about h2{font-family:'Playfair Display',serif;color:var(--green);font-size:30px;margin-bottom:12px}
+.about p{font-size:14px;line-height:1.8;color:#666}
+
+footer{background:#142e22;color:white;padding:45px 25px 20px;margin-top:65px}
+.footer-inner{max-width:1200px;margin:auto}
+.footer-top{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;padding-bottom:30px}
+.footer-top h3{color:var(--gold);margin-bottom:12px}
+.footer-top p,.footer-top a{font-size:12px;color:#d0dbd2;line-height:2}
+.copyright{text-align:center;border-top:1px solid #ffffff25;padding-top:20px;font-size:12px;line-height:2}
+.creator{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:14px}
+
+@media(max-width:850px){
+.book-grid{grid-template-columns:repeat(2,1fr)}
+.hero h1{font-size:44px}
 }
 
-.about p{
- color:#666;
- line-height:1.8;
- font-size:14px;
- margin-bottom:20px;
+@media(max-width:550px){
+.navbar{padding:12px}
+.brand-name{font-size:14px}
+.logo{width:38px}
+.navlinks{gap:10px;font-size:10px}
+.navlinks .hide{display:none}
+.hero{min-height:550px}
+.hero h1{font-size:36px}
+.stats{gap:25px}
+.container{padding:0 14px}
+.book-grid{gap:12px}
+.cover{height:175px}
+.cover strong{font-size:15px}
+.shelf{padding:12px}
+.about{padding:30px 18px}
 }
-
-.about a{
- display:inline-block;
- background:var(--green);
- color:white;
- padding:13px 22px;
- border-radius:6px;
- font-weight:700;
-}
-
-/* FOOTER */
-
-footer{
- background:#142e22;
- color:white;
- padding:45px 25px 20px;
- margin-top:65px;
-}
-
-.footer-inner{
- max-width:1200px;
- margin:auto;
-}
-
-.footer-top{
- display:flex;
- justify-content:space-between;
- gap:30px;
- flex-wrap:wrap;
- padding-bottom:30px;
-}
-
-.footer-top h3{
- color:var(--gold);
- margin-bottom:12px;
-}
-
-.footer-top p,
-.footer-top a{
- color:#d0dbd2;
- font-size:12px;
- line-height:2;
-}
-
-.copyright{
- border-top:1px solid #ffffff25;
- text-align:center;
- padding-top:20px;
- color:#cbd5ce;
- font-size:12px;
- line-height:2;
-}
-
-.creator{
- color:var(--gold);
- font-weight:800;
- letter-spacing:1.5px;
- font-size:14px;
-}
-
-/* BOOK POPUP */
-
-.modal{
- display:none;
- position:fixed;
- inset:0;
- z-index:200;
- background:#000a;
- align-items:center;
- justify-content:center;
- padding:20px;
-}
-
-.modal.show{
- display:flex;
-}
-
-.modal-content{
- background:white;
- border-radius:12px;
- padding:25px;
- width:100%;
- max-width:400px;
- text-align:center;
- position:relative;
-}
-
-.modal-content .cover{
- max-width:140px;
- margin:10px auto 20px;
- height:170px;
-}
-
-.close{
- position:absolute;
- top:10px;
- right:15px;
- border:0;
- background:none;
- font-size:26px;
-}
-
-.modal-content p{
- color:#777;
- font-size:13px;
- margin:10px 0;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media(max-width:900px){
-
- .book-grid{
-  grid-template-columns:repeat(3,1fr);
- }
-
- .hero h1{
-  font-size:46px;
- }
-
-}
-
-@media(max-width:600px){
-
- .navbar{
-  padding:12px;
- }
-
- .brand-name{
-  font-size:15px;
- }
-
- .logo{
-  width:40px;
- }
-
- .navlinks{
-  gap:12px;
-  font-size:11px;
- }
-
- .navlinks .hide{
-  display:none;
- }
-
- .hero{
-  min-height:560px;
- }
-
- .hero h1{
-  font-size:37px;
- }
-
- .hero p{
-  font-size:14px;
- }
-
- .hero-stats{
-  gap:25px;
- }
-
- .container{
-  padding:0 15px;
-  margin:40px auto;
- }
-
- .book-grid{
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
- }
-
- .cover{
-  height:175px;
- }
-
- .shelf{
-  padding:12px;
- }
-
- .about{
-  padding:30px 20px;
- }
-
-}
-
 </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
 <header>
-
 <div class="navbar">
 
 <a href="#home" class="brand">
 
 <svg class="logo" viewBox="0 0 100 100">
-
-<path d="M50 32 C34 19 18 21 9 25 V76 C25 69 39 72 50 84 Z"
-fill="#245b43" stroke="#d7b66d" stroke-width="3"/>
-
-<path d="M50 32 C66 19 82 21 91 25 V76 C75 69 61 72 50 84 Z"
-fill="#245b43" stroke="#d7b66d" stroke-width="3"/>
-
+<path d="M50 32 C34 19 18 21 9 25 V76 C25 69 39 72 50 84 Z" fill="#245b43" stroke="#d7b66d" stroke-width="3"/>
+<path d="M50 32 C66 19 82 21 91 25 V76 C75 69 61 72 50 84 Z" fill="#245b43" stroke="#d7b66d" stroke-width="3"/>
 <path d="M50 32 V84" stroke="#d7b66d" stroke-width="3"/>
-
-<path d="M50 8 L55 21 L69 21 L58 30 L62 44 L50 36 L38 44 L42 30 L31 21 L45 21 Z"
-fill="#d7b66d"/>
-
+<path d="M50 8 L55 21 L69 21 L58 30 L62 44 L50 36 L38 44 L42 30 L31 21 L45 21 Z" fill="#d7b66d"/>
 </svg>
 
 <span class="brand-name">
@@ -641,468 +277,204 @@ SHUKLESHWAR
 </a>
 
 <nav class="navlinks">
-
 <a href="#home">Home</a>
 <a href="#categories">Categories</a>
-<a href="#trending">Trending</a>
+<a href="#library">Library</a>
 <a href="#about" class="hide">About</a>
 <a href="#library" class="navbtn">Explore Books</a>
-
 </nav>
 
 </div>
-
 </header>
 
-<!-- HERO SECTION WITH YOUR PHOTO -->
-
 <section class="hero" id="home">
-
 <div class="hero-content">
 
-<div class="hero-tag">
-WELCOME TO SHUKLESHWAR EBOOK
-</div>
+<div class="hero-tag">WELCOME TO SHUKLESHWAR EBOOK</div>
 
-<h1>
-Discover Knowledge.<br>
-Explore Infinite Worlds.
-</h1>
+<h1>Discover Knowledge.<br>Explore Infinite Worlds.</h1>
 
 <p>
 A world of knowledge is waiting for you.
-Explore inspiring books, discover new ideas,
+Discover inspiring books, explore new ideas
 and make reading a part of your everyday life.
 </p>
 
-<div class="hero-buttons">
+<a href="#library" class="primary">Explore Our Library →</a>
+<a href="#categories" class="secondary">Browse Categories</a>
 
-<a href="#library" class="primary-btn">
-Explore Our Library →
-</a>
-
-<a href="#categories" class="secondary-btn">
-Browse Categories
-</a>
-
-</div>
-
-<div class="hero-stats">
-
-<div>
-<strong>Digital</strong>
-<span>Book Collection</span>
-</div>
-
-<div>
-<strong>24/7</strong>
-<span>Online Access</span>
-</div>
-
-<div>
-<strong>Instant</strong>
-<span>PDF Access</span>
+<div class="stats">
+<div><strong>Digital</strong><span>Book Collection</span></div>
+<div><strong>24/7</strong><span>Online Access</span></div>
+<div><strong>Instant</strong><span>PDF Access</span></div>
 </div>
 
 </div>
-
-</div>
-
 </section>
-
-<!-- LIBRARY -->
 
 <section class="container" id="library">
 
 <div class="heading" style="text-align:center">
-
 <h2>Discover Your Next Book</h2>
-
-<p>
-Search, explore and find your favourite books.
-</p>
-
+<p>Search and explore our digital collection.</p>
 </div>
 
 <div class="searchbox">
-
-<input
-type="search"
-id="search"
-placeholder="Search books, authors or categories..."
->
-
-<button onclick="renderBooks()">
-Search
-</button>
-
+<input type="search" id="search" placeholder="Search books or categories...">
+<button onclick="renderBooks()">Search</button>
 </div>
 
-<!-- CATEGORIES -->
-
 <div id="categories">
-
 <div class="heading">
-
-<h2>Browse By Categories</h2>
-
-<p>Explore your favourite subjects.</p>
-
+<h2>Browse Categories</h2>
+<p>Find books according to your interests.</p>
 </div>
 
 <div class="categories">
-
 <button class="category active" data-cat="All">All Books</button>
-
 <button class="category" data-cat="Education">🎓 Education</button>
-
-<button class="category" data-cat="Technology">💻 Technology</button>
-
-<button class="category" data-cat="Business">📈 Business</button>
-
-<button class="category" data-cat="Fiction">📖 Fiction</button>
-
 <button class="category" data-cat="History">🏛 History</button>
-
-<button class="category" data-cat="Self Help">🧠 Self Help</button>
-
+<button class="category" data-cat="Religion">📖 Religion</button>
+<button class="category" data-cat="Technology">💻 Technology</button>
+<button class="category" data-cat="Business">📈 Business</button>
+</div>
 </div>
 
-</div>
-
-<!-- TRENDING -->
-
-<div id="trending" style="margin-top:45px">
-
-<div class="heading">
-
-<h2>🔥 Trending Books</h2>
-
-<p>Popular picks from our collection.</p>
-
+<div class="heading" style="margin-top:40px">
+<h2>📚 Our Book Collection</h2>
+<p>Explore books available in Shukleshwar Ebook.</p>
 </div>
 
 <div class="shelf">
-
-<div class="book-grid" id="trendingBooks"></div>
-
-</div>
-
-</div>
-
-<!-- ALL BOOKS -->
-
-<div style="margin-top:50px">
-
-<div class="heading">
-
-<h2>Explore Our Collection</h2>
-
-<p>Find the perfect book for your journey.</p>
-
-</div>
-
-<div class="shelf">
-
 <div class="book-grid" id="bookList"></div>
-
-</div>
-
 </div>
 
 </section>
 
-<!-- ABOUT -->
-
 <section class="container" id="about">
-
 <div class="about">
-
 <h2>Knowledge Has No Limits</h2>
-
 <p>
 Shukleshwar Ebook is your digital destination
 for reading, learning and discovering knowledge.
 Explore new ideas and open a new world with every book.
 </p>
-
-<a href="#library">Start Exploring →</a>
-
 </div>
-
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-
 <div class="footer-inner">
 
 <div class="footer-top">
-
 <div>
-
 <h3>SHUKLESHWAR EBOOK</h3>
-
 <p>Your Digital Library for Knowledge and Inspiration.</p>
-
 <p>Discover • Read • Learn • Grow</p>
-
 </div>
 
 <div>
-
 <h3>Quick Links</h3>
-
 <p><a href="#home">Home</a></p>
-
-<p><a href="#categories">Categories</a></p>
-
-<p><a href="#trending">Trending Books</a></p>
-
+<p><a href="#library">Our Library</a></p>
+<p><a href="#about">About Us</a></p>
 </div>
 
 <div>
-
-<h3>Contact Us</h3>
-
+<h3>Contact</h3>
 <p>Email: your-email@example.com</p>
-
 <p>For enquiries and support.</p>
-
 </div>
-
 </div>
 
 <div class="copyright">
-
 © 2026 SHUKLESHWAR EBOOK. All Rights Reserved.
-
 <br>
-
 Designed & Developed by
-
 <br>
-
-<span class="creator">
-PRANAV PRASHANT BANSOD
-</span>
-
+<span class="creator">PRANAV PRASHANT BANSOD</span>
 </div>
 
 </div>
-
 </footer>
-
-<!-- BOOK DETAILS -->
-
-<div class="modal" id="bookModal"
-onclick="if(event.target===this)closeBook()">
-
-<div class="modal-content">
-
-<button class="close" onclick="closeBook()">×</button>
-
-<div id="bookDetails"></div>
-
-</div>
-
-</div>
 
 <script>
 
-// SAMPLE BOOK COLLECTION
-// Replace these sample books with books you have
-// permission to distribute.
+// BOOK DATABASE
+// Add your future books here.
 
-const books=[
+const books = [
 
 {
 id:1,
-title:"The Art of Learning",
-author:"Sample Author",
-category:"Education",
-price:49,
-icon:"🎓",
-color:"#315b76",
-trending:true
-},
-
-{
-id:2,
-title:"Digital World",
-author:"Sample Author",
-category:"Technology",
-price:79,
-icon:"💻",
-color:"#493b72",
-trending:true
-},
-
-{
-id:3,
-title:"Business Mastery",
-author:"Sample Author",
-category:"Business",
-price:99,
-icon:"📈",
-color:"#79543b",
-trending:true
-},
-
-{
-id:4,
-title:"The Silent Journey",
-author:"Sample Author",
-category:"Fiction",
-price:59,
+title:"The Ramayana of Valmiki - Ayodhya Kanda",
+author:"Translated by Manmatha Nath Dutt",
+category:"Religion",
+price:0,
 icon:"📖",
-color:"#a04d55",
+color:"#315b43",
+pdfUrl:"./books/ramayana-ayodhya-kanda.pdf",
 trending:true
-},
-
-{
-id:5,
-title:"Think Better",
-author:"Sample Author",
-category:"Self Help",
-price:69,
-icon:"🧠",
-color:"#34715d"
-},
-
-{
-id:6,
-title:"Future of AI",
-author:"Sample Author",
-category:"Technology",
-price:89,
-icon:"🤖",
-color:"#345d7a"
-},
-
-{
-id:7,
-title:"Smart Money",
-author:"Sample Author",
-category:"Business",
-price:79,
-icon:"💰",
-color:"#806b35"
-},
-
-{
-id:8,
-title:"Study Smarter",
-author:"Sample Author",
-category:"Education",
-price:39,
-icon:"✏️",
-color:"#496b76"
-},
-
-{
-id:9,
-title:"World History",
-author:"Sample Author",
-category:"History",
-price:59,
-icon:"🏛",
-color:"#795b37"
-},
-
-{
-id:10,
-title:"The Power of Habits",
-author:"Sample Author",
-category:"Self Help",
-price:89,
-icon:"🌱",
-color:"#547d5a"
 }
 
 ];
-
-let selectedCategory="All";
 
 // CREATE BOOK CARD
 
 function makeCard(book){
 
 return `
-
-<div class="book" onclick="openBook(${book.id})">
+<div class="book">
 
 <div class="cover" style="background:${book.color}">
-
 <span>${book.icon}</span>
-
 <strong>${book.title}</strong>
-
 <small>SHUKLESHWAR EBOOK</small>
-
 </div>
 
 <h3>${book.title}</h3>
 
-<div class="author">
-By ${book.author}
-</div>
+<div class="author">${book.author}</div>
 
 <div class="book-bottom">
+<span class="price">${book.price===0?"FREE":"₹"+book.price}</span>
+<span class="pdf-label">PDF BOOK</span>
+</div>
 
-<span class="price">
-₹${book.price}
-</span>
+<div class="book-actions">
+<a class="view" href="${book.pdfUrl}" target="_blank" rel="noopener">
+View PDF
+</a>
 
-<span class="pdf-label">
-PDF BOOK
-</span>
-
+<a class="download" href="${book.pdfUrl}" download>
+Download
+</a>
 </div>
 
 </div>
-
 `;
 
 }
 
 // DISPLAY BOOKS
 
+let selectedCategory="All";
+
 function renderBooks(){
 
-const query=
-document.getElementById("search").value.toLowerCase();
+const query=document.getElementById("search").value.toLowerCase();
 
 const filtered=books.filter(book=>
-
-(selectedCategory==="All" ||
-book.category===selectedCategory)
-
+(selectedCategory==="All" || book.category===selectedCategory)
 &&
-
-(
-book.title.toLowerCase().includes(query) ||
-book.author.toLowerCase().includes(query) ||
-book.category.toLowerCase().includes(query)
-)
-
+(book.title.toLowerCase().includes(query)
+|| book.author.toLowerCase().includes(query)
+|| book.category.toLowerCase().includes(query))
 );
 
 document.getElementById("bookList").innerHTML=
-
 filtered.length
-?
-filtered.map(makeCard).join("")
-:
-'<div class="empty">No books found. Try another search.</div>';
-
-document.getElementById("trendingBooks").innerHTML=
-
-books
-.filter(book=>book.trending)
-.map(makeCard)
-.join("");
+?filtered.map(makeCard).join("")
+:'<div class="empty">No books found. Try another search.</div>';
 
 }
 
@@ -1117,8 +489,7 @@ document.querySelectorAll(".category").forEach(button=>{
 
 button.addEventListener("click",()=>{
 
-document.querySelector(".category.active")
-.classList.remove("active");
+document.querySelector(".category.active").classList.remove("active");
 
 button.classList.add("active");
 
@@ -1130,68 +501,7 @@ renderBooks();
 
 });
 
-// BOOK DETAILS POPUP
-
-function openBook(id){
-
-const book=books.find(item=>item.id===id);
-
-document.getElementById("bookDetails").innerHTML=`
-
-<div class="cover" style="background:${book.color}">
-
-<span>${book.icon}</span>
-
-<strong>${book.title}</strong>
-
-<small>SHUKLESHWAR EBOOK</small>
-
-</div>
-
-<h2>${book.title}</h2>
-
-<p>Author: ${book.author}</p>
-
-<p>Category: ${book.category}</p>
-
-<h2 style="color:#245b43">₹${book.price}</h2>
-
-<p>Digital PDF Book</p>
-
-<p>
-Secure payment and PDF delivery will be available
-after payment and storage integration.
-</p>
-
-<button class="primary-btn" onclick="buyBook()">
-Buy & Download
-</button>
-
-`;
-
-document.getElementById("bookModal")
-.classList.add("show");
-
-}
-
-function closeBook(){
-
-document.getElementById("bookModal")
-.classList.remove("show");
-
-}
-
-// PAYMENT PLACEHOLDER
-
-function buyBook(){
-
-alert(
-"Online payment and PDF delivery are not connected yet. Please check back soon."
-);
-
-}
-
-// INITIALIZE WEBSITE
+// START WEBSITE
 
 renderBooks();
 
