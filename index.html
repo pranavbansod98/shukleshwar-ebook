@@ -4,383 +4,359 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shukleshwar Ebook Library</title>
-<meta name="description" content="Explore books, discover knowledge and read digital ebooks at Shukleshwar Ebook Library.">
-<meta name="keywords" content="Shukleshwar Ebook, Ramayan PDF, online library, ebooks">
-<meta name="author" content="Pranav Prashant Bansod">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<title>Shukleshwar Ebook Library</title>
+
+<meta name="description" content="Discover and explore books at Shukleshwar Ebook Library. Read and download digital books.">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-
-:root{
---green:#185b43;
---dark:#103c2e;
---gold:#d9b66b;
---cream:#faf9f5;
---text:#24332c;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-html{scroll-behavior:smooth}
-
-body{
-font-family:'DM Sans',sans-serif;
-background:var(--cream);
-color:var(--text);
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9f6;
+    color: #183d30;
 }
 
-header{
-background:white;
-padding:15px 7%;
-display:flex;
-align-items:center;
-justify-content:space-between;
-position:sticky;
-top:0;
-z-index:100;
-box-shadow:0 2px 12px #0000000c;
+header {
+    background: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000012;
 }
 
-.logo{
-display:flex;
-align-items:center;
-gap:10px;
-color:var(--green);
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-.logo-icon{
-font-size:37px;
+.logo-icon {
+    font-size: 38px;
 }
 
-.logo h2{
-font-family:'Playfair Display',serif;
-font-size:23px;
+.logo h2 {
+    font-family: Georgia, serif;
+    color: #205b45;
+    font-size: 23px;
 }
 
-.logo small{
-display:block;
-font-size:10px;
-letter-spacing:3px;
-color:#a68a4d;
-font-weight:bold;
+.logo small {
+    display: block;
+    color: #b28a3d;
+    letter-spacing: 4px;
+    font-size: 10px;
 }
 
-nav{
-display:flex;
-align-items:center;
-gap:27px;
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
 }
 
-nav a{
-text-decoration:none;
-color:#26352e;
-font-weight:600;
-font-size:14px;
+nav a {
+    text-decoration: none;
+    color: #263b32;
+    font-weight: bold;
 }
 
-nav a:hover{color:#bd9952}
-
-.nav-btn,.btn{
-background:var(--green);
-color:white;
-padding:13px 22px;
-border-radius:8px;
-text-decoration:none;
-font-weight:700;
-display:inline-block;
-border:0;
-cursor:pointer;
+nav a:hover {
+    color: #b28a3d;
 }
 
-.hero{
-min-height:610px;
-background:
-linear-gradient(#000000a8,#000000a8),
-url('hero-books.jpg') center/cover no-repeat;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-color:white;
-padding:70px 20px;
+.btn {
+    background: #205b45;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
 }
 
-.hero-content{max-width:850px}
-
-.hero-label{
-color:var(--gold);
-letter-spacing:5px;
-font-size:13px;
-font-weight:800;
-margin-bottom:25px;
+.hero {
+    min-height: 650px;
+    background:
+    linear-gradient(#000000a6, #000000b8),
+    url("hero-books.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
 }
 
-.hero h1{
-font-family:'Playfair Display',serif;
-font-size:clamp(40px,6vw,68px);
-line-height:1.2;
-margin-bottom:25px;
+.hero-content {
+    max-width: 850px;
 }
 
-.hero p{
-font-size:17px;
-line-height:1.8;
-color:#eeeeee;
-max-width:700px;
-margin:auto auto 30px;
+.hero .welcome {
+    color: #e4bd65;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 30px;
 }
 
-.hero-buttons{
-display:flex;
-justify-content:center;
-gap:15px;
-flex-wrap:wrap;
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.2;
+    margin-bottom: 25px;
 }
 
-.gold-btn{
-background:var(--gold);
-color:#172b20;
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
 }
 
-.outline-btn{
-border:1px solid white;
-color:white;
-background:transparent;
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
-.stats{
-display:flex;
-justify-content:center;
-gap:65px;
-margin-top:55px;
-flex-wrap:wrap;
+.gold-btn {
+    background: #e2bd6d;
+    color: #173b2d;
+    padding: 17px 27px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
-.stat h2{
-color:var(--gold);
-font-size:27px;
+.outline-btn {
+    border: 1px solid white;
+    padding: 17px 27px;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
 }
 
-.stat p{font-size:13px;margin-top:5px}
-
-section{padding:65px 7%}
-
-.section-title{
-font-family:'Playfair Display',serif;
-font-size:34px;
-color:var(--dark);
-margin-bottom:10px;
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+    margin-top: 55px;
 }
 
-.subtitle{
-color:#777;
-margin-bottom:30px;
+.stats h2 {
+    color: #e2bd6d;
+    font-size: 27px;
 }
 
-.search-box{
-max-width:760px;
-margin:0 auto 55px;
-display:flex;
-background:white;
-padding:8px;
-border:1px solid #e5e5e5;
-border-radius:12px;
+.stats p {
+    font-size: 13px;
 }
 
-.search-box input{
-flex:1;
-min-width:0;
-padding:15px;
-border:0;
-outline:0;
-font-size:16px;
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 65px 25px;
 }
 
-.search-box button{
-background:var(--green);
-color:white;
-border:0;
-padding:14px 27px;
-border-radius:8px;
-cursor:pointer;
-font-weight:bold;
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 12px;
 }
 
-.categories{
-display:flex;
-gap:12px;
-flex-wrap:wrap;
-margin-bottom:55px;
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
 }
 
-.category{
-border:1px solid #e2e2e2;
-background:white;
-padding:12px 23px;
-border-radius:30px;
-cursor:pointer;
-font-size:14px;
+.search-box {
+    display: flex;
+    max-width: 760px;
+    margin: 0 auto 60px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 8px;
 }
 
-.category.active,.category:hover{
-background:var(--green);
-color:white;
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 16px;
 }
 
-.books-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(230px,260px));
-gap:25px;
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0 60px;
 }
 
-.book-card{
-background:white;
-padding:15px;
-border:1px solid #e7e7e7;
-border-radius:13px;
-transition:.3s;
+.category {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 13px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
 }
 
-.book-card:hover{
-transform:translateY(-7px);
-box-shadow:0 12px 30px #00000012;
+.category.active,
+.category:hover {
+    background: #205b45;
+    color: white;
 }
 
-.cover{
-width:100%;
-height:300px;
-object-fit:cover;
-object-position:center;
-border-radius:8px;
-background:#eee;
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
 }
 
-.book-info{padding:15px 3px 5px}
-
-.book-info h3{
-font-family:'Playfair Display',serif;
-font-size:21px;
-margin-bottom:8px;
+.book-card {
+    background: white;
+    border: 1px solid #e5e1d9;
+    border-radius: 12px;
+    padding: 15px;
+    transition: .3s;
 }
 
-.book-info p{
-font-size:13px;
-color:#777;
-margin-bottom:12px;
+.book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px #00000012;
 }
 
-.tag{
-display:inline-block;
-background:#eaf3ed;
-color:var(--green);
-padding:6px 12px;
-border-radius:20px;
-font-size:11px;
-font-weight:bold;
-margin-bottom:14px;
+.book-cover {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #eee;
 }
 
-.book-actions{
-display:flex;
-gap:9px;
+.book-card h3 {
+    margin: 17px 0 8px;
+    font-family: Georgia, serif;
+    font-size: 21px;
 }
 
-.book-actions a{
-flex:1;
-text-align:center;
-padding:11px 5px;
-font-size:12px;
-border-radius:7px;
-text-decoration:none;
-font-weight:700;
+.author {
+    color: #888;
+    margin-bottom: 15px;
+    font-size: 14px;
 }
 
-.read-btn{
-background:var(--green);
-color:white;
+.price {
+    color: #b28a3d;
+    font-weight: bold;
+    font-size: 19px;
+    margin-bottom: 15px;
 }
 
-.download-btn{
-background:#f0e8d7;
-color:#584521;
+.book-actions {
+    display: flex;
+    gap: 8px;
 }
 
-.about{
-background:#f0eee6;
-text-align:center;
+.book-actions a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px 5px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
 }
 
-.about-content{
-max-width:760px;
-margin:auto;
+.view-btn {
+    background: #e8f0eb;
+    color: #205b45;
 }
 
-.about p{
-line-height:1.9;
-color:#666;
-margin-top:18px;
+.download-btn {
+    background: #205b45;
+    color: white;
 }
 
-footer{
-background:#103c2e;
-color:white;
-padding:45px 7% 25px;
-text-align:center;
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 35px;
+    color: #777;
 }
 
-footer h2{
-font-family:'Playfair Display',serif;
-color:var(--gold);
-font-size:27px;
-margin-bottom:12px;
+.about {
+    background: #173d30;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
 }
 
-footer p{
-color:#ddd;
-font-size:14px;
-line-height:1.8;
+.about h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 20px;
 }
 
-.creator{
-margin-top:25px;
-padding-top:20px;
-border-top:1px solid #ffffff30;
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #e0e8e2;
 }
 
-.creator strong{color:var(--gold)}
-
-footer a{
-color:var(--gold);
-text-decoration:none;
+footer {
+    background: #102c22;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    line-height: 2;
 }
 
-.no-books{
-grid-column:1/-1;
-padding:35px;
-text-align:center;
-color:#777;
+footer strong {
+    color: #e2bd6d;
 }
 
-@media(max-width:700px){
-header{padding:13px 5%;flex-wrap:wrap}
-nav{gap:12px;margin-top:12px;flex-wrap:wrap}
-nav a{font-size:12px}
-.nav-btn{padding:9px 12px}
-section{padding:45px 5%}
-.stats{gap:25px}
-.hero{min-height:550px}
-.section-title{font-size:29px}
-.books-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.cover{height:210px}
-.book-info h3{font-size:17px}
-.book-actions{flex-direction:column}
-}
+@media(max-width: 750px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
 
-@media(max-width:390px){
-.books-grid{grid-template-columns:1fr}
-.cover{height:300px}
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+
+    .stats h2 {
+        font-size: 21px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
 }
 </style>
 </head>
@@ -388,236 +364,290 @@ section{padding:45px 5%}
 <body>
 
 <header>
-<div class="logo">
-<div class="logo-icon">📖</div>
-<div>
-<h2>SHUKLESHWAR</h2>
-<small>EBOOK LIBRARY</small>
-</div>
-</div>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#categories">Categories</a>
-<a href="#trending">Trending</a>
-<a href="#about">About</a>
-<a class="nav-btn" href="#trending">Explore Books</a>
-</nav>
+    <div class="logo">
+        <div class="logo-icon">📖</div>
+        <div>
+            <h2>SHUKLESHWAR</h2>
+            <small>EBOOK LIBRARY</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+        <a href="#books" class="btn">Explore Books</a>
+    </nav>
+
 </header>
 
-<!-- HERO SECTION -->
+<section class="hero" id="home">
 
-<div class="hero" id="home">
-<div class="hero-content">
+    <div class="hero-content">
 
-<div class="hero-label">
-WELCOME TO SHUKLESHWAR EBOOK
-</div>
+        <div class="welcome">
+            WELCOME TO SHUKLESHWAR EBOOK
+        </div>
 
-<h1>Discover Knowledge.<br>Explore Infinite Worlds.</h1>
+        <h1>
+            Discover Knowledge.<br>
+            Explore Infinite Worlds.
+        </h1>
 
-<p>
-A world of knowledge is waiting for you.
-Explore inspiring books, discover new ideas,
-and make reading a part of your everyday life.
-</p>
+        <p>
+            A world of knowledge is waiting for you.
+            Explore inspiring books, discover new ideas,
+            and make reading a part of your everyday life.
+        </p>
 
-<div class="hero-buttons">
-<a href="#trending" class="btn gold-btn">Explore Our Library →</a>
-<a href="#categories" class="btn outline-btn">Browse Categories</a>
-</div>
+        <div class="hero-buttons">
+            <a href="#books" class="gold-btn">
+                Explore Our Library →
+            </a>
 
-<div class="stats">
-<div class="stat">
-<h2>Digital</h2>
-<p>Book Collection</p>
-</div>
-<div class="stat">
-<h2>24/7</h2>
-<p>Online Access</p>
-</div>
-<div class="stat">
-<h2>Instant</h2>
-<p>PDF Access</p>
-</div>
-</div>
+            <a href="#categories" class="outline-btn">
+                Browse Categories
+            </a>
+        </div>
 
-</div>
-</div>
+        <div class="stats">
+            <div>
+                <h2>Digital</h2>
+                <p>Book Collection</p>
+            </div>
 
-<!-- LIBRARY SECTION -->
+            <div>
+                <h2>24/7</h2>
+                <p>Online Access</p>
+            </div>
 
-<section id="library">
+            <div>
+                <h2>Instant</h2>
+                <p>PDF Access</p>
+            </div>
+        </div>
 
-<div class="search-box">
-<input type="text" id="searchInput"
-placeholder="Search books, authors or categories..."
-oninput="filterBooks()">
-<button onclick="filterBooks()">Search</button>
-</div>
-
-<div id="categories">
-<h2 class="section-title">Browse By Categories</h2>
-<p class="subtitle">Explore your favourite subjects.</p>
-
-<div class="categories">
-<button class="category active" onclick="selectCategory('All',this)">All Books</button>
-<button class="category" onclick="selectCategory('Education',this)">🎓 Education</button>
-<button class="category" onclick="selectCategory('Technology',this)">💻 Technology</button>
-<button class="category" onclick="selectCategory('Business',this)">📈 Business</button>
-<button class="category" onclick="selectCategory('Fiction',this)">📖 Fiction</button>
-<button class="category" onclick="selectCategory('History',this)">🏛 History</button>
-<button class="category" onclick="selectCategory('Spiritual',this)">🙏 Spiritual</button>
-</div>
-</div>
-
-<div id="trending">
-<h2 class="section-title">🔥 Trending Books</h2>
-<p class="subtitle">Discover books from our collection.</p>
-
-<div class="books-grid" id="booksGrid">
-
-<!-- RAMAYAN BOOK -->
-
-<div class="book-card"
-data-title="Ramayan"
-data-author="Valmiki"
-data-category="Spiritual History">
-
-<img src="ramayan-cover.webp"
-alt="Ramayan book cover"
-class="cover">
-
-<div class="book-info">
-
-<span class="tag">SPIRITUAL • HISTORY</span>
-
-<h3>Ramayan</h3>
-
-<p>Author: Valmiki</p>
-
-<div class="book-actions">
-<a class="read-btn"
-href="ramayan.pdf"
-target="_blank"
-rel="noopener">
-Read PDF
-</a>
-
-<a class="download-btn"
-href="ramayan.pdf"
-download="Ramayan.pdf">
-Download
-</a>
-</div>
-
-</div>
-</div>
-
-</div>
-
-<p id="noBooks" class="no-books" style="display:none">
-No books found. Try another search.
-</p>
-
-</div>
+    </div>
 </section>
 
-<!-- ABOUT SECTION -->
+<main class="container">
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search books, authors or categories..."
+        >
+
+        <button class="btn" onclick="searchBooks()">
+            Search
+        </button>
+    </div>
+
+    <section id="categories">
+
+        <h2 class="section-title">Browse By Categories</h2>
+
+        <p class="subtitle">
+            Explore your favourite subjects.
+        </p>
+
+        <div class="categories">
+
+            <button class="category active" onclick="filterBooks('all',this)">
+                All Books
+            </button>
+
+            <button class="category" onclick="filterBooks('Education',this)">
+                🎓 Education
+            </button>
+
+            <button class="category" onclick="filterBooks('Technology',this)">
+                💻 Technology
+            </button>
+
+            <button class="category" onclick="filterBooks('Business',this)">
+                📈 Business
+            </button>
+
+            <button class="category" onclick="filterBooks('Fiction',this)">
+                📚 Fiction
+            </button>
+
+            <button class="category" onclick="filterBooks('History',this)">
+                🏛️ History
+            </button>
+
+            <button class="category" onclick="filterBooks('Spiritual',this)">
+                🙏 Spiritual
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="books">
+
+        <h2 class="section-title">🔥 Trending Books</h2>
+
+        <p class="subtitle">
+            Discover books from our digital collection.
+        </p>
+
+        <div class="book-grid" id="bookGrid">
+
+            <!-- RAMAYAN BOOK -->
+
+            <div class="book-card"
+                 data-category="Spiritual"
+                 data-title="Ramayan"
+                 data-author="Valmiki">
+
+                <img
+                    src="ramayan-cover.jpg"
+                    alt="Ramayan Krishna Arjuna Cover"
+                    class="book-cover"
+                >
+
+                <h3>Ramayan</h3>
+
+                <p class="author">
+                    By Valmiki
+                </p>
+
+                <p class="price">
+                    Free
+                </p>
+
+                <div class="book-actions">
+
+                    <a
+                        href="ramayan.pdf"
+                        target="_blank"
+                        class="view-btn">
+                        View PDF
+                    </a>
+
+                    <a
+                        href="ramayan.pdf"
+                        download="Ramayan.pdf"
+                        class="download-btn">
+                        Download
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="no-results" id="noResults">
+            <h3>No books found!</h3>
+            <p>Try searching with another name or category.</p>
+        </div>
+
+    </section>
+
+</main>
 
 <section class="about" id="about">
-<div class="about-content">
 
-<h2 class="section-title">About Shukleshwar Ebook</h2>
+    <h2>About Shukleshwar Ebook Library</h2>
 
-<p>
-Welcome to Shukleshwar Ebook Library, your digital
-destination for discovering knowledge and exploring
-books. Our goal is to make reading accessible and
-convenient for everyone.
-</p>
+    <p>
+        Shukleshwar Ebook Library is a digital destination
+        for readers and knowledge seekers.
 
-<p>
-Explore our growing collection of digital books,
-discover new subjects and enjoy reading from anywhere.
-</p>
+        Our mission is to make books and learning resources
+        accessible to everyone through a simple and
+        beautiful online reading experience.
 
-</div>
+        Discover knowledge, explore new ideas and
+        enjoy reading anytime, anywhere.
+    </p>
+
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-<h2>SHUKLESHWAR EBOOK LIBRARY</h2>
 
-<p>Discover Knowledge. Explore Infinite Worlds.</p>
+    <h2>📖 SHUKLESHWAR EBOOK LIBRARY</h2>
 
-<p>Thank you for visiting our digital library.</p>
+    <p>
+        Your Digital Destination for Knowledge.
+    </p>
 
-<div class="creator">
-<p>Website Designed & Created By</p>
-<strong>PRANAV PRASHANT BANSOD</strong>
-<p>© 2026 Shukleshwar Ebook. All Rights Reserved.</p>
-</div>
+    <p>
+        Website Created & Developed By
+        <strong>PRANAV PRASHANT BANSOD</strong>
+    </p>
+
+    <p>
+        © 2026 Shukleshwar Ebook Library.
+        All Rights Reserved.
+    </p>
 
 </footer>
 
 <script>
 
-let selectedCategory = "All";
+let currentCategory = "all";
 
-function filterBooks(){
+function filterBooks(category, button) {
 
-const search = document
-.getElementById("searchInput")
-.value.toLowerCase();
+    currentCategory = category;
 
-const books = document.querySelectorAll(".book-card");
+    document.querySelectorAll(".category").forEach(btn => {
+        btn.classList.remove("active");
+    });
 
-let visible = 0;
+    button.classList.add("active");
 
-books.forEach(book=>{
-
-const title = book.dataset.title.toLowerCase();
-const author = book.dataset.author.toLowerCase();
-const category = book.dataset.category.toLowerCase();
-
-const matchesSearch =
-title.includes(search) ||
-author.includes(search) ||
-category.includes(search);
-
-const matchesCategory =
-selectedCategory === "All" ||
-category.includes(selectedCategory.toLowerCase());
-
-if(matchesSearch && matchesCategory){
-book.style.display = "";
-visible++;
-}else{
-book.style.display = "none";
+    searchBooks();
 }
 
-});
+function searchBooks() {
 
-document.getElementById("noBooks").style.display =
-visible === 0 ? "block" : "none";
+    let search = document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase();
 
+    let cards = document.querySelectorAll(".book-card");
+
+    let visible = 0;
+
+    cards.forEach(card => {
+
+        let title = card.dataset.title.toLowerCase();
+        let author = card.dataset.author.toLowerCase();
+        let category = card.dataset.category.toLowerCase();
+
+        let matchesSearch =
+            title.includes(search) ||
+            author.includes(search) ||
+            category.includes(search);
+
+        let matchesCategory =
+            currentCategory === "all" ||
+            card.dataset.category === currentCategory;
+
+        if (matchesSearch && matchesCategory) {
+            card.style.display = "block";
+            visible++;
+        } else {
+            card.style.display = "none";
+        }
+
+    });
+
+    document.getElementById("noResults").style.display =
+        visible === 0 ? "block" : "none";
 }
 
-function selectCategory(category,button){
-
-selectedCategory = category;
-
-document.querySelectorAll(".category").forEach(btn=>{
-btn.classList.remove("active");
-});
-
-button.classList.add("active");
-
-filterBooks();
-
-}
+document.getElementById("searchInput")
+    .addEventListener("input", searchBooks);
 
 </script>
 
