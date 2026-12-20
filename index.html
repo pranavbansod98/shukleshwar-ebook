@@ -4,10 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Shukleshwar Ebook | Digital Library</title>
-
-<meta name="description" content="Discover books, explore knowledge and read online at Shukleshwar Ebook.">
+<meta name="description" content="Discover, read and download books at Shukleshwar Ebook, your online digital library.">
+<meta name="theme-color" content="#245b43">
 
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 
@@ -22,8 +21,13 @@
 }
 
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--bg);color:#25342b}
+body{
+font-family:'DM Sans',sans-serif;
+background:var(--bg);
+color:#25342b;
+}
 a{text-decoration:none;color:inherit}
+button{font-family:inherit}
 
 header{
 background:white;
@@ -44,7 +48,6 @@ gap:15px;
 }
 
 .brand{display:flex;align-items:center;gap:10px}
-
 .logo{width:48px;height:48px}
 
 .brand-name{
@@ -62,7 +65,14 @@ letter-spacing:3px;
 color:#a17b36;
 }
 
-.navlinks{display:flex;gap:24px;align-items:center;font-size:13px;font-weight:700}
+.navlinks{
+display:flex;
+gap:24px;
+align-items:center;
+font-size:13px;
+font-weight:700;
+}
+
 .navlinks a:hover{color:#a17b36}
 
 .navbtn{
@@ -84,8 +94,18 @@ linear-gradient(#0008,#000b),
 url("./hero-books.jpg") center/cover no-repeat;
 }
 
-.hero-content{max-width:900px;width:90%;padding:80px 0}
-.hero-tag{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:5px}
+.hero-content{
+max-width:900px;
+width:90%;
+padding:80px 0;
+}
+
+.hero-tag{
+color:var(--gold);
+font-size:12px;
+font-weight:800;
+letter-spacing:5px;
+}
 
 .hero h1{
 font-family:'Playfair Display',serif;
@@ -95,7 +115,12 @@ margin:24px 0;
 text-shadow:0 3px 15px #000;
 }
 
-.hero p{max-width:680px;margin:0 auto 30px;line-height:1.9;color:#eee}
+.hero p{
+max-width:680px;
+margin:0 auto 30px;
+line-height:1.9;
+color:#eee;
+}
 
 .primary,.secondary{
 display:inline-block;
@@ -116,13 +141,33 @@ margin-top:55px;
 flex-wrap:wrap;
 }
 
-.stats strong{display:block;color:var(--gold);font-size:23px}
+.stats strong{
+display:block;
+color:var(--gold);
+font-size:23px;
+}
+
 .stats span{font-size:11px}
 
-.container{max-width:1200px;margin:55px auto;padding:0 24px}
+.container{
+max-width:1200px;
+margin:55px auto;
+padding:0 24px;
+}
+
 .heading{margin-bottom:25px}
-.heading h2{font-family:'Playfair Display',serif;font-size:30px;color:var(--dark)}
-.heading p{color:#777;font-size:13px;margin-top:7px}
+
+.heading h2{
+font-family:'Playfair Display',serif;
+font-size:30px;
+color:var(--dark);
+}
+
+.heading p{
+color:#777;
+font-size:13px;
+margin-top:7px;
+}
 
 .searchbox{
 display:flex;
@@ -134,7 +179,15 @@ border:1px solid #e5e3dc;
 border-radius:8px;
 }
 
-.searchbox input{flex:1;min-width:0;border:0;outline:none;padding:13px;font-size:14px}
+.searchbox input{
+flex:1;
+min-width:0;
+border:0;
+outline:none;
+padding:13px;
+font-size:14px;
+}
+
 .searchbox button,.buy{
 background:var(--green);
 color:white;
@@ -145,7 +198,13 @@ font-weight:700;
 cursor:pointer;
 }
 
-.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.categories{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
 .category{
 border:1px solid #e6e2d9;
 background:white;
@@ -154,10 +213,23 @@ border-radius:25px;
 cursor:pointer;
 }
 
-.category.active,.category:hover{background:var(--green);color:white}
+.category.active,.category:hover{
+background:var(--green);
+color:white;
+}
 
-.shelf{background:white;border:1px solid #e8e5dd;border-radius:12px;padding:22px}
-.book-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.shelf{
+background:white;
+border:1px solid #e8e5dd;
+border-radius:12px;
+padding:22px;
+}
+
+.book-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
 
 .book{
 border:1px solid #e9e6de;
@@ -166,7 +238,10 @@ padding:12px;
 transition:.2s;
 }
 
-.book:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0001}
+.book:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px #0001;
+}
 
 .cover{
 height:220px;
@@ -181,12 +256,20 @@ border-radius:5px;
 }
 
 .cover span{font-size:40px;margin-bottom:15px}
-.cover strong{font-family:'Playfair Display',serif;font-size:19px}
-.cover small{font-size:9px;letter-spacing:2px;margin-top:12px}
+
+.cover strong{
+font-family:'Playfair Display',serif;
+font-size:19px;
+}
+
+.cover small{
+font-size:9px;
+letter-spacing:2px;
+margin-top:12px;
+}
 
 .book h3{font-size:14px;margin-top:12px}
 .author{font-size:11px;color:#888;margin-top:5px}
-
 .price{font-size:15px;color:var(--green);font-weight:800}
 
 .book-bottom{
@@ -196,9 +279,20 @@ justify-content:space-between;
 margin-top:15px;
 }
 
-.pdf-label{font-size:10px;background:#eaf2e9;color:var(--green);padding:5px 8px;border-radius:4px}
+.pdf-label{
+font-size:10px;
+background:#eaf2e9;
+color:var(--green);
+padding:5px 8px;
+border-radius:4px;
+}
 
-.book-actions{display:flex;gap:7px;margin-top:13px}
+.book-actions{
+display:flex;
+gap:7px;
+margin-top:13px;
+}
+
 .book-actions a{
 flex:1;
 text-align:center;
@@ -211,7 +305,12 @@ font-weight:800;
 .view{border:1px solid var(--green);color:var(--green)}
 .download{background:var(--green);color:white}
 
-.empty{grid-column:1/-1;text-align:center;padding:30px;color:#777}
+.empty{
+grid-column:1/-1;
+text-align:center;
+padding:30px;
+color:#777;
+}
 
 .about{
 background:#e9eee5;
@@ -220,16 +319,58 @@ padding:45px;
 text-align:center;
 }
 
-.about h2{font-family:'Playfair Display',serif;color:var(--green);font-size:30px;margin-bottom:12px}
-.about p{font-size:14px;line-height:1.8;color:#666}
+.about h2{
+font-family:'Playfair Display',serif;
+color:var(--green);
+font-size:30px;
+margin-bottom:12px;
+}
 
-footer{background:#142e22;color:white;padding:45px 25px 20px;margin-top:65px}
+.about p{
+font-size:14px;
+line-height:1.8;
+color:#666;
+}
+
+footer{
+background:#142e22;
+color:white;
+padding:45px 25px 20px;
+margin-top:65px;
+}
+
 .footer-inner{max-width:1200px;margin:auto}
-.footer-top{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;padding-bottom:30px}
+
+.footer-top{
+display:flex;
+justify-content:space-between;
+gap:25px;
+flex-wrap:wrap;
+padding-bottom:30px;
+}
+
 .footer-top h3{color:var(--gold);margin-bottom:12px}
-.footer-top p,.footer-top a{font-size:12px;color:#d0dbd2;line-height:2}
-.copyright{text-align:center;border-top:1px solid #ffffff25;padding-top:20px;font-size:12px;line-height:2}
-.creator{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:14px}
+
+.footer-top p,.footer-top a{
+font-size:12px;
+color:#d0dbd2;
+line-height:2;
+}
+
+.copyright{
+text-align:center;
+border-top:1px solid #ffffff25;
+padding-top:20px;
+font-size:12px;
+line-height:2;
+}
+
+.creator{
+color:var(--gold);
+font-weight:800;
+letter-spacing:2px;
+font-size:14px;
+}
 
 @media(max-width:850px){
 .book-grid{grid-template-columns:repeat(2,1fr)}
@@ -261,7 +402,6 @@ footer{background:#142e22;color:white;padding:45px 25px 20px;margin-top:65px}
 <div class="navbar">
 
 <a href="#home" class="brand">
-
 <svg class="logo" viewBox="0 0 100 100">
 <path d="M50 32 C34 19 18 21 9 25 V76 C25 69 39 72 50 84 Z" fill="#245b43" stroke="#d7b66d" stroke-width="3"/>
 <path d="M50 32 C66 19 82 21 91 25 V76 C75 69 61 72 50 84 Z" fill="#245b43" stroke="#d7b66d" stroke-width="3"/>
@@ -273,7 +413,6 @@ footer{background:#142e22;color:white;padding:45px 25px 20px;margin-top:65px}
 SHUKLESHWAR
 <small>EBOOK LIBRARY</small>
 </span>
-
 </a>
 
 <nav class="navlinks">
@@ -366,6 +505,7 @@ Explore new ideas and open a new world with every book.
 <div class="footer-inner">
 
 <div class="footer-top">
+
 <div>
 <h3>SHUKLESHWAR EBOOK</h3>
 <p>Your Digital Library for Knowledge and Inspiration.</p>
@@ -381,9 +521,10 @@ Explore new ideas and open a new world with every book.
 
 <div>
 <h3>Contact</h3>
-<p>Email: your-email@example.com</p>
+<p>Email: Contact the website administrator</p>
 <p>For enquiries and support.</p>
 </div>
+
 </div>
 
 <div class="copyright">
@@ -412,7 +553,7 @@ category:"Religion",
 price:0,
 icon:"📖",
 color:"#315b43",
-pdfUrl: "./ramayan.pdf",
+pdfUrl:"./ramayan.pdf",
 trending:true
 }
 
@@ -441,13 +582,20 @@ return `
 </div>
 
 <div class="book-actions">
-<a class="view" href="${book.pdfUrl}" target="_blank" rel="noopener">
+
+<a class="view"
+href="${book.pdfUrl}"
+target="_blank"
+rel="noopener">
 View PDF
 </a>
 
-<a class="download" href="${book.pdfUrl}" download>
+<a class="download"
+href="${book.pdfUrl}"
+download="Ramayan.pdf">
 Download
 </a>
+
 </div>
 
 </div>
@@ -461,17 +609,25 @@ let selectedCategory="All";
 
 function renderBooks(){
 
-const query=document.getElementById("search").value.toLowerCase();
+const searchInput=document.getElementById("search");
+const query=searchInput.value.toLowerCase().trim();
 
 const filtered=books.filter(book=>
+
 (selectedCategory==="All" || book.category===selectedCategory)
 &&
-(book.title.toLowerCase().includes(query)
-|| book.author.toLowerCase().includes(query)
-|| book.category.toLowerCase().includes(query))
+(
+book.title.toLowerCase().includes(query)
+||
+book.author.toLowerCase().includes(query)
+||
+book.category.toLowerCase().includes(query)
+)
+
 );
 
 document.getElementById("bookList").innerHTML=
+
 filtered.length
 ?filtered.map(makeCard).join("")
 :'<div class="empty">No books found. Try another search.</div>';
