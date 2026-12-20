@@ -7,7 +7,7 @@
 
 <title>Shukleshwar Ebook Library</title>
 
-<meta name="description" content="Discover and explore books at Shukleshwar Ebook Library. Read and download digital books.">
+<meta name="description" content="Discover books and explore knowledge at Shukleshwar Ebook Library.">
 
 <style>
 * {
@@ -22,6 +22,8 @@ body {
     background: #faf9f6;
     color: #183d30;
 }
+
+/* HEADER */
 
 header {
     background: white;
@@ -85,11 +87,14 @@ nav a:hover {
     font-weight: bold;
 }
 
+/* HERO SECTION */
+
 .hero {
     min-height: 650px;
     background:
     linear-gradient(#000000a6, #000000b8),
     url("hero-books.jpg") center/cover no-repeat;
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -102,7 +107,7 @@ nav a:hover {
     max-width: 850px;
 }
 
-.hero .welcome {
+.welcome {
     color: #e4bd65;
     letter-spacing: 5px;
     font-weight: bold;
@@ -162,6 +167,8 @@ nav a:hover {
     font-size: 13px;
 }
 
+/* MAIN CONTENT */
+
 .container {
     max-width: 1250px;
     margin: auto;
@@ -178,6 +185,8 @@ nav a:hover {
     color: #777;
     margin-bottom: 30px;
 }
+
+/* SEARCH */
 
 .search-box {
     display: flex;
@@ -197,6 +206,8 @@ nav a:hover {
     padding: 15px;
     font-size: 16px;
 }
+
+/* CATEGORIES */
 
 .categories {
     display: flex;
@@ -220,9 +231,14 @@ nav a:hover {
     color: white;
 }
 
+/* BOOK CARDS */
+
 .book-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(230px, 1fr)
+    );
     gap: 25px;
 }
 
@@ -242,7 +258,7 @@ nav a:hover {
 .book-cover {
     width: 100%;
     height: 320px;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 8px;
     background: #eee;
 }
@@ -298,6 +314,8 @@ nav a:hover {
     color: #777;
 }
 
+/* ABOUT */
+
 .about {
     background: #173d30;
     color: white;
@@ -318,6 +336,8 @@ nav a:hover {
     color: #e0e8e2;
 }
 
+/* FOOTER */
+
 footer {
     background: #102c22;
     color: white;
@@ -330,7 +350,10 @@ footer strong {
     color: #e2bd6d;
 }
 
+/* MOBILE */
+
 @media(max-width: 750px) {
+
     header {
         flex-wrap: wrap;
         gap: 15px;
@@ -363,10 +386,13 @@ footer strong {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
 
     <div class="logo">
         <div class="logo-icon">📖</div>
+
         <div>
             <h2>SHUKLESHWAR</h2>
             <small>EBOOK LIBRARY</small>
@@ -382,6 +408,8 @@ footer strong {
     </nav>
 
 </header>
+
+<!-- HERO -->
 
 <section class="hero" id="home">
 
@@ -403,6 +431,7 @@ footer strong {
         </p>
 
         <div class="hero-buttons">
+
             <a href="#books" class="gold-btn">
                 Explore Our Library →
             </a>
@@ -410,9 +439,11 @@ footer strong {
             <a href="#categories" class="outline-btn">
                 Browse Categories
             </a>
+
         </div>
 
         <div class="stats">
+
             <div>
                 <h2>Digital</h2>
                 <p>Book Collection</p>
@@ -427,14 +458,21 @@ footer strong {
                 <h2>Instant</h2>
                 <p>PDF Access</p>
             </div>
+
         </div>
 
     </div>
+
 </section>
+
+<!-- MAIN -->
 
 <main class="container">
 
+    <!-- SEARCH -->
+
     <div class="search-box">
+
         <input
             type="text"
             id="searchInput"
@@ -444,11 +482,16 @@ footer strong {
         <button class="btn" onclick="searchBooks()">
             Search
         </button>
+
     </div>
+
+    <!-- CATEGORIES -->
 
     <section id="categories">
 
-        <h2 class="section-title">Browse By Categories</h2>
+        <h2 class="section-title">
+            Browse By Categories
+        </h2>
 
         <p class="subtitle">
             Explore your favourite subjects.
@@ -456,31 +499,38 @@ footer strong {
 
         <div class="categories">
 
-            <button class="category active" onclick="filterBooks('all',this)">
+            <button class="category active"
+                onclick="filterBooks('all',this)">
                 All Books
             </button>
 
-            <button class="category" onclick="filterBooks('Education',this)">
+            <button class="category"
+                onclick="filterBooks('Education',this)">
                 🎓 Education
             </button>
 
-            <button class="category" onclick="filterBooks('Technology',this)">
+            <button class="category"
+                onclick="filterBooks('Technology',this)">
                 💻 Technology
             </button>
 
-            <button class="category" onclick="filterBooks('Business',this)">
+            <button class="category"
+                onclick="filterBooks('Business',this)">
                 📈 Business
             </button>
 
-            <button class="category" onclick="filterBooks('Fiction',this)">
+            <button class="category"
+                onclick="filterBooks('Fiction',this)">
                 📚 Fiction
             </button>
 
-            <button class="category" onclick="filterBooks('History',this)">
+            <button class="category"
+                onclick="filterBooks('History',this)">
                 🏛️ History
             </button>
 
-            <button class="category" onclick="filterBooks('Spiritual',this)">
+            <button class="category"
+                onclick="filterBooks('Spiritual',this)">
                 🙏 Spiritual
             </button>
 
@@ -488,9 +538,13 @@ footer strong {
 
     </section>
 
+    <!-- BOOK COLLECTION -->
+
     <section id="books">
 
-        <h2 class="section-title">🔥 Trending Books</h2>
+        <h2 class="section-title">
+            🔥 Trending Books
+        </h2>
 
         <p class="subtitle">
             Discover books from our digital collection.
@@ -501,14 +555,17 @@ footer strong {
             <!-- RAMAYAN BOOK -->
 
             <div class="book-card"
-                 data-category="Spiritual"
-                 data-title="Ramayan"
-                 data-author="Valmiki">
+                data-category="Spiritual"
+                data-title="Ramayan"
+                data-author="Valmiki">
+
+                <!-- CORRECT IMAGE FILE NAME -->
 
                 <img
-                    src="ramayan-cover.jpg"
-                    alt="Ramayan Krishna Arjuna Cover"
+                    src="ramayan-cover.webp"
+                    alt="Ramayan Book Cover"
                     class="book-cover"
+                    onerror="this.onerror=null;this.alt='Ramayan cover image not found';"
                 >
 
                 <h3>Ramayan</h3>
@@ -526,6 +583,7 @@ footer strong {
                     <a
                         href="ramayan.pdf"
                         target="_blank"
+                        rel="noopener"
                         class="view-btn">
                         View PDF
                     </a>
@@ -544,13 +602,20 @@ footer strong {
         </div>
 
         <div class="no-results" id="noResults">
+
             <h3>No books found!</h3>
-            <p>Try searching with another name or category.</p>
+
+            <p>
+                Try searching with another name or category.
+            </p>
+
         </div>
 
     </section>
 
 </main>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
 
@@ -569,6 +634,8 @@ footer strong {
     </p>
 
 </section>
+
+<!-- FOOTER -->
 
 <footer>
 
@@ -589,6 +656,8 @@ footer strong {
     </p>
 
 </footer>
+
+<!-- SEARCH SCRIPT -->
 
 <script>
 
@@ -612,7 +681,8 @@ function searchBooks() {
     let search = document
         .getElementById("searchInput")
         .value
-        .toLowerCase();
+        .toLowerCase()
+        .trim();
 
     let cards = document.querySelectorAll(".book-card");
 
@@ -621,7 +691,9 @@ function searchBooks() {
     cards.forEach(card => {
 
         let title = card.dataset.title.toLowerCase();
+
         let author = card.dataset.author.toLowerCase();
+
         let category = card.dataset.category.toLowerCase();
 
         let matchesSearch =
@@ -634,10 +706,15 @@ function searchBooks() {
             card.dataset.category === currentCategory;
 
         if (matchesSearch && matchesCategory) {
+
             card.style.display = "block";
+
             visible++;
+
         } else {
+
             card.style.display = "none";
+
         }
 
     });
